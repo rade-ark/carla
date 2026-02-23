@@ -19,11 +19,6 @@ This is an MCP (Model Context Protocol) server designed to manage the configurat
 .\venv\Scripts\python.exe config_manager.py
 ```
 
-## Config Location
-
-The server manages the config file at:
-`C:\Users\atrim\.gemini\antigravity\mcp_config.json`
-
 ## Adding to Antigravity
 
 To register this server itself in Antigravity, add the following to your `mcp_config.json`:
@@ -33,9 +28,7 @@ To register this server itself in Antigravity, add the following to your `mcp_co
   "mcpServers": {
     "config-manager": {
       "command": "python",
-      "args": [
-        "c:/Users/atrim/OneDrive/Desktop/projects/ojass/mcp-config-manager/config_manager.py"
-      ]
+      "args": []
     }
   }
 }

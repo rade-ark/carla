@@ -1,25 +1,20 @@
-# Byte-compiled / optimized / DLL files
+# Python
 __pycache__/
 *.py[cod]
 *$py.class
-
-# Virtual environments
 venv/
 .venv/
 env/
-.env/
+.env
 
-# IDE / Editor
+# IDEs
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# MCP / Project specific
-.gemini/
-mcp_config.json
-.agent/skills/*/scripts/venv/
-
-# OS generated
-.DS_Store
+# OS
 Thumbs.db
+Desktop.ini
+
+# Project specific
+*.png
+*.log
