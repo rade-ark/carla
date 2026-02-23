@@ -1,27 +1,22 @@
 # Antigravity MCP Config Manager
 
-This is an MCP (Model Context Protocol) server designed to manage the configuration of your Antigravity MCP servers.
+Manage Antigravity MCP server configurations through a standardized interface.
 
 ## Features
+- **Read Config**: View current `mcp_config.json`.
+- **List Servers**: Overview of all registered servers.
+- **Manage Servers**: Add, update, or remove configurations.
 
-- **Read Config**: View the entire `mcp_config.json`.
-- **List Servers**: See all configured servers at a glance.
-- **Add/Update Server**: Easily add new MCP servers or modify existing ones.
-- **Remove Server**: Delete servers from the configuration.
+## Setup
+The server runs in a dedicated virtual environment (Python 3.12).
 
-## Installation
-
-1. Ensure you have Python 3.12 (or 3.11+) installed.
-2. The project is set up in its own virtual environment.
-
-```bash
-# To run the server manually:
+```powershell
+# Run manually
 .\venv\Scripts\python.exe config_manager.py
 ```
 
 ## Adding to Antigravity
-
-To register this server itself in Antigravity, add the following to your `mcp_config.json`:
+Register this server by adding it to your `mcp_config.json`:
 
 ```json
 {
@@ -33,4 +28,4 @@ To register this server itself in Antigravity, add the following to your `mcp_co
   }
 }
 ```
-*(Note: Replace `python` with the path to your venv python if needed)*
+*(Note: Use the absolute path to your venv's python executable if `python` is not in your path.)*
