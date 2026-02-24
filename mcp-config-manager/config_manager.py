@@ -4,8 +4,6 @@ from pathlib import Path
 from typing import Any, Dict, Optional
 from mcp.server.fastmcp import FastMCP
 
-# Path to Antigravity MCP config
-# Defaulting to the verified path for this user
 CONFIG_PATH = Path(os.path.expanduser("~")) / ".gemini" / "antigravity" / "mcp_config.json"
 
 # Initialize FastMCP server
